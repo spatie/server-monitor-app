@@ -6,14 +6,14 @@
 
 We all dream of servers that need no maintenance at all. But unfortunately in reality this is not the case. Disks can get full, processes can crash, the server can run out of memory...
 
-This commandline app keeps an eye on the health of all your servers. There are a few [checks that come out of the box](https://docs.spatie.be/laravel-server-monitor/v1/monitoring-basics/built-in-checks).
+This commandline app keeps an eye on the health of all your servers. There are a few [checks that come out of the box](https://spatie.be/docs/laravel-server-monitor/v1/monitoring-basics/built-in-checks).
 
-When something goes wrong it can [notify you](https://docs.spatie.be/laravel-server-monitor/v1/monitoring-basics/notifications-and-events) via Slack or mail. This is what a Slack notification looks like:
+When something goes wrong it can [notify you](https://spatie.be/docs/laravel-server-monitor/v1/monitoring-basics/notifications-and-events) via Slack or mail. This is what a Slack notification looks like:
 
-![Screenshot slack](https://docs.spatie.be/images/server-monitor/check-failed.jpg)
+![Screenshot slack](https://spatie.be/docs/laravel-server-monitor/v1/images/check-failed.jpg)
 
 
-Under the hood the server-monitor-app is a vanilla Laravel 5.4 application with the [laravel-server-monitor](https://docs.spatie.be/laravel-server-monitor) installed into it. If you know your way around Laravel, it's recommended that you use [laravel-server-monitor](https://docs.spatie.be/laravel-server-monitor) instead of this app.
+Under the hood the server-monitor-app is a vanilla Laravel 5.4 application with the [laravel-server-monitor](https://spatie.be/docs/laravel-server-monitor) installed into it. If you know your way around Laravel, it's recommended that you use [laravel-server-monitor](https://spatie.be/docs/laravel-server-monitor) instead of this app.
 
 ## Support us
 
@@ -25,7 +25,7 @@ We highly appreciate you sending us a postcard from your hometown, mentioning wh
 
 ## Requirements
 
-See the requirements [in the docs of the underlying package](https://docs.spatie.be/laravel-server-monitor/v1/requirements).
+See the requirements [in the docs of the underlying package](https://spatie.be/docs/laravel-server-monitor/v1/requirements).
 
 ## Installation
 
@@ -165,7 +165,7 @@ You can also list all active checks on all hosts:
 php artisan server-monitor:list-checks
 ```
 
-Finally, if you've got a large amount of servers to monitor you can [import them from a JSON file](https://docs.spatie.be/laravel-server-monitor/v1/monitoring-basics/managing-hosts#syncing-from-a-file):
+Finally, if you've got a large amount of servers to monitor you can [import them from a JSON file](https://spatie.be/docs/laravel-server-monitor/v1/monitoring-basics/managing-hosts#syncing-from-a-file):
 
 ```php
 php artisan server-monitor:sync-file <hosts.json>
@@ -173,13 +173,13 @@ php artisan server-monitor:sync-file <hosts.json>
 
 ## Advanced usage
 
-Under the hood the `server-monitor-app` is a vanilla Laravel 5.4 application with our [laravel-server-monitor](https://github.com/spatie/laravel-server-monitor) installed into it. Please refer to [it's extensive documentation](https://docs.spatie.be/laravel-server-monitor) to know more how to configure and use this application. 
+Under the hood the `server-monitor-app` is a vanilla Laravel 5.4 application with our [laravel-server-monitor](https://github.com/spatie/laravel-server-monitor) installed into it. Please refer to [it's extensive documentation](https://spatie.be/docs/laravel-server-monitor) to know more how to configure and use this application. 
 
 By default the application will use a `sqlite` database located at `<installation directory>/database.sqlite` to store all monitors.
 
 ## Documentation
 
-You'll find the documentation of the underlying `laravel-server-monitor` package on [https://docs.spatie.be/laravel-server-monitor/v1](https://docs.spatie.be/laravel-server-monitor/v1). 
+You'll find the documentation of the underlying `laravel-server-monitor` package on [https://spatie.be/docs/laravel-server-monitor/v1](https://spatie.be/docs/laravel-server-monitor/v1). 
 
 Find yourself stuck using this app or the underlying package? Found a bug? Do you have general questions or suggestions for improving the uptime monitor? Feel free to [create an issue on GitHub](https://github.com/spatie/laravel-server-monitor/issues), we'll try to address it as soon as possible.
 
